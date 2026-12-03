@@ -1,6 +1,6 @@
 # Entrega 4 — Auditoria e Correção de Vulnerabilidades (Ambiente Windows)
 
-**Vídeo de Demonstração:** [INSERIR LINK DO GOOGLE DRIVE AQUI]
+**Vídeo de Demonstração:** [https://drive.google.com/file/d/1CL95ZXqT5q9zDK7DPQ3U_kQrYm0s3lXC/view?usp=drivesdk]
 
 ## 1. Objetivo e Escopo
 Auditoria de segurança (SAST e SCA) e remediação de vulnerabilidades em uma aplicação web Python projetada para servidores **Windows (Windows Server 2022 / Windows 11)**. O escopo cobre revisão de dependências, gestão de segredos, autenticação, criptografia, exposição de rede e retestes automatizados.
